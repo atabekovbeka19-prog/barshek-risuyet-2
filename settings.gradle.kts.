@@ -16,4 +16,6 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "BarshekRisuyet"
+
 include(":app")
+
